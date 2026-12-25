@@ -94,7 +94,7 @@ System-Design/
 └── Part 4 - Wrap-up and Extras/
 ```
 
-Each part has a `README.md` with its lesson checklist, one folder per chapter, and one note per lesson. Click a part to see everything inside it.
+Each part has a `README.md` with its lesson checklist, one folder per chapter, and one note per lesson. Every part and chapter also has a `system-design photo` folder for its pictures. Click a part to see everything inside it.
 
 <details>
 <summary><b>Part 1 - Foundations</b></summary>
@@ -102,22 +102,26 @@ Each part has a `README.md` with its lesson checklist, one folder per chapter, a
 ```text
 Part 1 - Foundations/
 ├── README.md
+├── system-design photo/
 ├── 01 - Introduction/
 │   ├── 01 - Introduction to Modern System Design.md
 │   ├── 02 - Why Every Developer Should Learn System Design.md
-│   └── 03 - Course Structure for Modern System Design.md
+│   ├── 03 - Course Structure for Modern System Design.md
+│   └── system-design photo/
 ├── 02 - System Design Interviews/
 │   ├── 01 - Guide to prepare for a System Design interview in 2027.md
 │   ├── 02 - System Design Interview Trap - Why Engineers Fail and Succeed.md
 │   ├── 03 - How AI Reshaped System Design and Interviews.md
 │   ├── 04 - How Roles and Tools Reshaped the System Design Interview.md
 │   ├── 05 - System Design Mock Interviews.md
-│   └── 06 - Let AI Evaluate Your System Design Interview Preparation.md
+│   ├── 06 - Let AI Evaluate Your System Design Interview Preparation.md
+│   └── system-design photo/
 ├── 03 - Preliminary System Design Concepts/
 │   ├── 01 - Abstractions in System Design.md
 │   ├── 02 - Network Abstractions - Remote Procedure Calls.md
 │   ├── 03 - Spectrum of Consistency Models.md
-│   └── 04 - The Spectrum of Failure Models.md
+│   ├── 04 - The Spectrum of Failure Models.md
+│   └── system-design photo/
 ├── 04 - Non-Functional System Characteristics/
 │   ├── 01 - Availability.md
 │   ├── 02 - Reliability.md
@@ -125,10 +129,12 @@ Part 1 - Foundations/
 │   ├── 04 - Maintainability.md
 │   ├── 05 - Fault Tolerance.md
 │   ├── 06 - Non-Functional Requirements for System Design Interviews.md
-│   └── 07 - Let AI Evaluate Your Understanding of Non-Functional Requirements.md
+│   ├── 07 - Let AI Evaluate Your Understanding of Non-Functional Requirements.md
+│   └── system-design photo/
 └── 05 - Back-of-the-Envelope Calculations/
     ├── 01 - Put Back-of-the-Envelope Numbers in Perspective.md
-    └── 02 - Examples of Resource Estimation.md
+    ├── 02 - Examples of Resource Estimation.md
+    └── system-design photo/
 ```
 
 </details>
@@ -139,27 +145,33 @@ Part 1 - Foundations/
 ```text
 Part 2 - Building Blocks/
 ├── README.md
+├── system-design photo/
 ├── 06 - Building Blocks/
-│   └── 01 - Introduction to Building Blocks for Modern System Design.md
+│   ├── 01 - Introduction to Building Blocks for Modern System Design.md
+│   └── system-design photo/
 ├── 07 - Domain Name System/
 │   ├── 01 - Introduction to Domain Name System (DNS).md
-│   └── 02 - How the Domain Name System Works.md
+│   ├── 02 - How the Domain Name System Works.md
+│   └── system-design photo/
 ├── 08 - Load Balancers/
 │   ├── 01 - Introduction to Load Balancers.md
 │   ├── 02 - Global and Local Load Balancing.md
-│   └── 03 - Advanced Details of Load Balancers.md
+│   ├── 03 - Advanced Details of Load Balancers.md
+│   └── system-design photo/
 ├── 09 - Databases/
 │   ├── 01 - Introduction to Databases.md
 │   ├── 02 - Types of Databases.md
 │   ├── 03 - Data Replication.md
 │   ├── 04 - Data Partitioning.md
-│   └── 05 - Trade-Offs in Databases.md
+│   ├── 05 - Trade-Offs in Databases.md
+│   └── system-design photo/
 ├── 10 - Key-Value Store/
 │   ├── 01 - System Design - The Key-Value Store.md
 │   ├── 02 - Design of a Key-Value Store.md
 │   ├── 03 - Ensure Scalability and Replication.md
 │   ├── 04 - Versioning Data and Achieving Configurability.md
-│   └── 05 - Enable Fault Tolerance and Failure Detection.md
+│   ├── 05 - Enable Fault Tolerance and Failure Detection.md
+│   └── system-design photo/
 ├── 11 - Content Delivery Network (CDN)/
 │   ├── 01 - System Design - The Content Delivery Network (CDN).md
 │   ├── 02 - Introduction to a CDN.md
@@ -167,22 +179,27 @@ Part 2 - Building Blocks/
 │   ├── 04 - In-Depth Investigation of CDN - Part 1.md
 │   ├── 05 - In-Depth Investigation of CDN - Part 2.md
 │   ├── 06 - Evaluation of CDN's Design.md
-│   └── 07 - Quiz on CDN's Design.md
+│   ├── 07 - Quiz on CDN's Design.md
+│   └── system-design photo/
 ├── 12 - Sequencer/
 │   ├── 01 - System Design - Sequencer.md
 │   ├── 02 - Design of a Unique ID Generator.md
-│   └── 03 - Unique IDs with Causality.md
+│   ├── 03 - Unique IDs with Causality.md
+│   └── system-design photo/
 ├── 13 - Distributed Monitoring/
 │   ├── 01 - System Design - Distributed Monitoring.md
 │   ├── 02 - Introduction to Distributed Monitoring.md
-│   └── 03 - Prerequisites of a Monitoring System.md
+│   ├── 03 - Prerequisites of a Monitoring System.md
+│   └── system-design photo/
 ├── 14 - Monitor Server-Side Errors/
 │   ├── 01 - Design of a Monitoring System.md
 │   ├── 02 - Detailed Design of a Monitoring System.md
-│   └── 03 - Visualize Data in a Monitoring System.md
+│   ├── 03 - Visualize Data in a Monitoring System.md
+│   └── system-design photo/
 ├── 15 - Monitor Client-Side Errors/
 │   ├── 01 - Focus on Client-Side Errors in a Monitoring System.md
-│   └── 02 - Design of a Client-Side Monitoring System.md
+│   ├── 02 - Design of a Client-Side Monitoring System.md
+│   └── system-design photo/
 ├── 16 - Distributed Cache/
 │   ├── 01 - System Design - The Distributed Cache.md
 │   ├── 02 - Background of Distributed Cache.md
@@ -190,7 +207,8 @@ Part 2 - Building Blocks/
 │   ├── 04 - Detailed Design of a Distributed Cache.md
 │   ├── 05 - Evaluation of a Distributed Cache's Design.md
 │   ├── 06 - Memcached versus Redis.md
-│   └── 07 - Distributed Cache System Design.md
+│   ├── 07 - Distributed Cache System Design.md
+│   └── system-design photo/
 ├── 17 - Distributed Messaging Queue/
 │   ├── 01 - System Design - The Distributed Messaging Queue.md
 │   ├── 02 - Requirements of a Distributed Messaging Queue's Design.md
@@ -198,18 +216,21 @@ Part 2 - Building Blocks/
 │   ├── 04 - Design of a Distributed Messaging Queue - Part 1.md
 │   ├── 05 - Design of a Distributed Messaging Queue - Part 2.md
 │   ├── 06 - Evaluation of a Distributed Messaging Queue's Design.md
-│   └── 07 - Quiz on the Distributed Messaging Queue's Design.md
+│   ├── 07 - Quiz on the Distributed Messaging Queue's Design.md
+│   └── system-design photo/
 ├── 18 - Pub-Sub/
 │   ├── 01 - System Design - The Pub-Sub Abstraction.md
 │   ├── 02 - Introduction to Pub-Sub.md
 │   ├── 03 - Design of a Pub-Sub System.md
-│   └── 04 - Pub-Sub System Design.md
+│   ├── 04 - Pub-Sub System Design.md
+│   └── system-design photo/
 ├── 19 - Rate Limiter/
 │   ├── 01 - System Design - The Rate Limiter.md
 │   ├── 02 - Requirements of a Rate Limiter's Design.md
 │   ├── 03 - Design of a Rate Limiter.md
 │   ├── 04 - Rate Limiter Algorithms.md
-│   └── 05 - Quiz on the Rate Limiter's Design.md
+│   ├── 05 - Quiz on the Rate Limiter's Design.md
+│   └── system-design photo/
 ├── 20 - Blob Store/
 │   ├── 01 - System Design - A Blob Store.md
 │   ├── 02 - Requirements of a Blob Store's Design.md
@@ -217,29 +238,34 @@ Part 2 - Building Blocks/
 │   ├── 04 - Design Considerations of a Blob Store.md
 │   ├── 05 - Evaluation of a Blob Store's Design.md
 │   ├── 06 - Quiz on the Blob Store's Design.md
-│   └── 07 - Blob Store System Design.md
+│   ├── 07 - Blob Store System Design.md
+│   └── system-design photo/
 ├── 21 - Distributed Search/
 │   ├── 01 - System Design - The Distributed Search.md
 │   ├── 02 - Requirements of a Distributed Search System's Design.md
 │   ├── 03 - Indexing in a Distributed Search.md
 │   ├── 04 - Design of a Distributed Search.md
 │   ├── 05 - Scaling Search and Indexing.md
-│   └── 06 - Evaluation of a Distributed Search's Design.md
+│   ├── 06 - Evaluation of a Distributed Search's Design.md
+│   └── system-design photo/
 ├── 22 - Distributed Logging/
 │   ├── 01 - System Design - Distributed Logging.md
 │   ├── 02 - Introduction to Distributed Logging.md
-│   └── 03 - Design of a Distributed Logging Service.md
+│   ├── 03 - Design of a Distributed Logging Service.md
+│   └── system-design photo/
 ├── 23 - Distributed Task Scheduler/
 │   ├── 01 - System Design - The Distributed Task Scheduler.md
 │   ├── 02 - Requirements of a Distributed Task Scheduler's Design.md
 │   ├── 03 - Design of a Distributed Task Scheduler.md
 │   ├── 04 - Design Considerations of a Distributed Task Scheduler.md
-│   └── 05 - Evaluation of a Distributed Task Scheduler's Design.md
+│   ├── 05 - Evaluation of a Distributed Task Scheduler's Design.md
+│   └── system-design photo/
 ├── 24 - Sharded Counters/
 │   ├── 01 - System Design - The Sharded Counters.md
 │   ├── 02 - High-Level Design of Sharded Counters.md
 │   ├── 03 - Detailed Design of Sharded Counters.md
-│   └── 04 - Quiz on the Sharded Counters' Design.md
+│   ├── 04 - Quiz on the Sharded Counters' Design.md
+│   └── system-design photo/
 ├── 25 - AI Building Blocks for System Design/
 │   ├── 01 - Models as Components in a System.md
 │   ├── 02 - Ranking, Prediction, and Classification Pipelines.md
@@ -247,12 +273,14 @@ Part 2 - Building Blocks/
 │   ├── 04 - Embeddings and Retrieval.md
 │   ├── 05 - Retrieval-Augmented Generation.md
 │   ├── 06 - Serving Models within Latency and Cost Budgets.md
-│   └── 07 - Evaluating and Protecting AI Features.md
+│   ├── 07 - Evaluating and Protecting AI Features.md
+│   └── system-design photo/
 └── 26 - Concluding the Building Blocks Discussion/
     ├── 01 - AI Evaluation of Building Blocks in E-Commerce Platform.md
     ├── 02 - AI Evaluation of Building Blocks in Online Education System.md
     ├── 03 - Wrapping Up the Building Blocks Discussion.md
-    └── 04 - The RESHADED Approach for System Design.md
+    ├── 04 - The RESHADED Approach for System Design.md
+    └── system-design photo/
 ```
 
 </details>
@@ -263,6 +291,7 @@ Part 2 - Building Blocks/
 ```text
 Part 3 - Design Problems/
 ├── README.md
+├── system-design photo/
 ├── 27 - Design YouTube/
 │   ├── 01 - System Design - YouTube.md
 │   ├── 02 - Requirements of YouTube's Design.md
@@ -271,26 +300,30 @@ Part 3 - Design Problems/
 │   ├── 05 - Evaluation of YouTube's Design.md
 │   ├── 06 - The Reality Is More Complicated.md
 │   ├── 07 - Quiz on YouTube's Design.md
-│   └── 08 - TikTok System Design.md
+│   ├── 08 - TikTok System Design.md
+│   └── system-design photo/
 ├── 28 - Design Quora/
 │   ├── 01 - System Design - Quora.md
 │   ├── 02 - Requirements of Quora's Design.md
 │   ├── 03 - Initial Design of Quora.md
 │   ├── 04 - Final Design of Quora.md
-│   └── 05 - Evaluation of Quora's Design.md
+│   ├── 05 - Evaluation of Quora's Design.md
+│   └── system-design photo/
 ├── 29 - Design Google Maps/
 │   ├── 01 - System Design - Google Maps.md
 │   ├── 02 - Requirements of Google Maps Design.md
 │   ├── 03 - Design of Google Maps.md
 │   ├── 04 - Challenges of Google Maps' Design.md
 │   ├── 05 - Detailed Design of Google Maps.md
-│   └── 06 - Evaluation of Google Maps' Design.md
+│   ├── 06 - Evaluation of Google Maps' Design.md
+│   └── system-design photo/
 ├── 30 - Design a Proximity Service - Yelp/
 │   ├── 01 - System Design - Yelp.md
 │   ├── 02 - Requirements of Yelp's Design.md
 │   ├── 03 - Design of Yelp.md
 │   ├── 04 - Design Considerations of Yelp.md
-│   └── 05 - Quiz on Yelp's Design.md
+│   ├── 05 - Quiz on Yelp's Design.md
+│   └── system-design photo/
 ├── 31 - Design Uber/
 │   ├── 01 - System Design - Uber.md
 │   ├── 02 - Requirements of Uber's Design.md
@@ -299,27 +332,33 @@ Part 3 - Design Problems/
 │   ├── 05 - Payment Service and Fraud Detection in Uber Design.md
 │   ├── 06 - Evaluation of Uber's Design.md
 │   ├── 07 - Quiz on Uber's Design.md
-│   └── 08 - Uber Eats System Design.md
+│   ├── 08 - Uber Eats System Design.md
+│   └── system-design photo/
 ├── 32 - Design Twitter/
 │   ├── 01 - System Design - Twitter.md
 │   ├── 02 - Requirements of Twitter's Design.md
 │   ├── 03 - High-level Design of Twitter.md
 │   ├── 04 - Detailed Design of Twitter.md
 │   ├── 05 - Client-side Load Balancer for Twitter.md
-│   └── 06 - Quiz on Twitter's Design.md
+│   ├── 06 - Quiz on Twitter's Design.md
+│   └── system-design photo/
 ├── 33 - Design Newsfeed System/
-│   └── 01 - System Design - Newsfeed System.md
+│   ├── 01 - System Design - Newsfeed System.md
+│   └── system-design photo/
 ├── 34 - Design Instagram/
 │   ├── 01 - System Design - Instagram.md
 │   ├── 02 - Requirements of Instagram's Design.md
 │   ├── 03 - Design of Instagram.md
 │   ├── 04 - Detailed Design of Instagram.md
 │   ├── 05 - Quiz on Instagram's Design.md
-│   └── 06 - Newsfeed System Design.md
+│   ├── 06 - Newsfeed System Design.md
+│   └── system-design photo/
 ├── 35 - Design a URL Shortening Service - TinyURL/
-│   └── 01 - System Design - TinyURL.md
+│   ├── 01 - System Design - TinyURL.md
+│   └── system-design photo/
 ├── 36 - Design a Web Crawler/
-│   └── 01 - System Design - Web Crawler.md
+│   ├── 01 - System Design - Web Crawler.md
+│   └── system-design photo/
 ├── 37 - Design WhatsApp/
 │   ├── 01 - System Design - WhatsApp.md
 │   ├── 02 - Requirements of WhatsApp's Design.md
@@ -327,7 +366,8 @@ Part 3 - Design Problems/
 │   ├── 04 - Detailed Design of WhatsApp.md
 │   ├── 05 - Evaluation of WhatsApp's Design.md
 │   ├── 06 - Quiz on WhatsApp's Design.md
-│   └── 07 - Facebook Messenger System Design.md
+│   ├── 07 - Facebook Messenger System Design.md
+│   └── system-design photo/
 ├── 38 - Design Typeahead Suggestion/
 │   ├── 01 - System Design - The Typeahead Suggestion System.md
 │   ├── 02 - Requirements of the Typeahead Suggestion System's Design.md
@@ -335,44 +375,55 @@ Part 3 - Design Problems/
 │   ├── 04 - Data Structure for Storing Prefixes.md
 │   ├── 05 - Detailed Design of the Typeahead Suggestion System.md
 │   ├── 06 - Evaluation of the Typeahead Suggestion System's Design.md
-│   └── 07 - Quiz on the Typeahead Suggestion System's Design.md
+│   ├── 07 - Quiz on the Typeahead Suggestion System's Design.md
+│   └── system-design photo/
 ├── 39 - Design a Collaborative Document Editing Service - Google Docs/
 │   ├── 01 - System Design - Google Docs.md
 │   ├── 02 - Requirements of Google Docs' Design.md
 │   ├── 03 - Design of Google Docs.md
 │   ├── 04 - Concurrency in Collaborative Editing.md
 │   ├── 05 - Evaluation of Google Docs' Design.md
-│   └── 06 - Zoom System Design.md
+│   ├── 06 - Zoom System Design.md
+│   └── system-design photo/
 ├── 40 - Design a Deployment System/
 │   ├── 01 - Introduction to Code Deployment System.md
-│   └── 02 - Design of a Code Deployment System.md
+│   ├── 02 - Design of a Code Deployment System.md
+│   └── system-design photo/
 ├── 41 - Design a Payment System/
 │   ├── 01 - Introduction to the Payment System.md
 │   ├── 02 - Design of a Payment System.md
-│   └── 03 - Payment System Design.md
+│   ├── 03 - Payment System Design.md
+│   └── system-design photo/
 ├── 42 - Design a LeetCode System/
 │   ├── 01 - Introduction to the LeetCode System.md
-│   └── 02 - Design of the LeetCode System.md
+│   ├── 02 - Design of the LeetCode System.md
+│   └── system-design photo/
 ├── 43 - Design Google Calendar/
 │   ├── 01 - System Design - Google Calendar.md
-│   └── 02 - Design of Google Calendar.md
+│   ├── 02 - Design of Google Calendar.md
+│   └── system-design photo/
 ├── 44 - Design Metrics Monitoring and Alerting Systems/
 │   ├── 01 - System Design - Metrics Monitoring and Alerting System.md
-│   └── 02 - Design of a Metrics Monitoring and Alerting System.md
+│   ├── 02 - Design of a Metrics Monitoring and Alerting System.md
+│   └── system-design photo/
 ├── 45 - Design a ChatGPT System/
 │   ├── 01 - System Design - ChatGPT System.md
 │   ├── 02 - Design of a ChatGPT System.md
-│   └── 03 - ChatGPT System Design.md
+│   ├── 03 - ChatGPT System Design.md
+│   └── system-design photo/
 ├── 46 - Design a Data Infrastructure System/
 │   ├── 01 - System Design - Data Infrastructure for AI-ML Systems.md
 │   ├── 02 - High-Level Design of Scalable Data Infrastructure for AI-ML.md
-│   └── 03 - Detailed Design of Scalable Data Infrastructure for AI-ML.md
+│   ├── 03 - Detailed Design of Scalable Data Infrastructure for AI-ML.md
+│   └── system-design photo/
 ├── 47 - LLM-Powered Customer Support Bot System Design/
 │   ├── 01 - System Design - LLM-Powered Customer Support Bot.md
-│   └── 02 - Design of an LLM-Powered Customer Support Bot.md
+│   ├── 02 - Design of an LLM-Powered Customer Support Bot.md
+│   └── system-design photo/
 └── 48 - AI-Powered Code Assistant System Design/
     ├── 01 - System Design - AI-Powered Code Assistant.md
-    └── 02 - System Design of an AI-Powered Code Assistant.md
+    ├── 02 - System Design of an AI-Powered Code Assistant.md
+    └── system-design photo/
 ```
 
 </details>
@@ -383,14 +434,17 @@ Part 3 - Design Problems/
 ```text
 Part 4 - Wrap-up and Extras/
 ├── README.md
+├── system-design photo/
 ├── 49 - Lessons from System Failures/
 │   ├── 01 - Lessons from System Failures.md
 │   ├── 02 - Facebook, WhatsApp, Instagram, Oculus Outage.md
 │   ├── 03 - AWS Kinesis Outage Affecting Many Organizations.md
-│   └── 04 - AWS Wide Spread Outage.md
+│   ├── 04 - AWS Wide Spread Outage.md
+│   └── system-design photo/
 ├── 50 - Concluding Remarks/
 │   ├── 01 - Conclusions.md
-│   └── 02 - Resources to Prepare for a System Design Interview.md
+│   ├── 02 - Resources to Prepare for a System Design Interview.md
+│   └── system-design photo/
 ├── 51 - Free System Design Lessons/
 │   ├── 01 - The All-in-One System Design Master Template.md
 │   ├── 02 - System Design Primer.md
@@ -405,13 +459,15 @@ Part 4 - Wrap-up and Extras/
 │   ├── 11 - NeetCode Pro - Does It Hold Up for System Design Interviews.md
 │   ├── 12 - Does Google Ask System Design Interview Questions for L4.md
 │   ├── 13 - Design Interview Guide - Low-level OOD to Advanced System Design.md
-│   └── 14 - System Design Interview PDF.md
+│   ├── 14 - System Design Interview PDF.md
+│   └── system-design photo/
 └── 52 - System Design Case Studies/
     ├── 01 - How Spotify Wrapped Scales for 7M Users.md
     ├── 02 - How Amazon Scales for Prime Day.md
     ├── 03 - 6 Tips from a System Design Expert - How Twilio Builds for Scale.md
     ├── 04 - Dropbox System Design.md
-    └── 05 - Ticketmaster System Design.md
+    ├── 05 - Ticketmaster System Design.md
+    └── system-design photo/
 ```
 
 </details>
